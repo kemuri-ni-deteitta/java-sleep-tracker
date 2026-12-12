@@ -134,6 +134,7 @@ public final class NightSleepAnalyzer {
                         && !date.atTime(NIGHT_END).isAfter(loggingEnd))
                 .toList();
     }
+
     /**
      * Проверяет, пересекается ли сессия сна с ночным интервалом
      * указанной календарной даты.
